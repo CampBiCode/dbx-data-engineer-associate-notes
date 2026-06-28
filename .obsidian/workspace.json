@@ -1,0 +1,262 @@
+{
+  "main": {
+    "id": "5e7291c68ef16176",
+    "type": "split",
+    "children": [
+      {
+        "id": "e52d877f9b5a4794",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e9fad133467f25a1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data storage/Delta lake/Delta lake index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Delta lake index"
+            }
+          },
+          {
+            "id": "f6d76038e10e90f9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Databricks/Databricks index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Databricks index"
+            }
+          },
+          {
+            "id": "4c63f9680007f8e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Databricks/Databricks unity catalog/Databricks unity catalog architecture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Databricks unity catalog architecture"
+            }
+          },
+          {
+            "id": "b30eaa82ff1b0952",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data architecture/Databricks/Delta lake/Delta lake compaction optimize and z-order.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Delta lake compaction optimize and z-order"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "95c48e32f361c1fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "090d2aa42650a5e7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9902b979257acc17",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9039dc280fde920e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "view functions",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "bbac92e592f49429",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 432
+  },
+  "right": {
+    "id": "93941b41ffd53ce4",
+    "type": "split",
+    "children": [
+      {
+        "id": "00188377fa6899da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "288de8b2613bff1c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for README"
+            }
+          },
+          {
+            "id": "13fe80158c5761a1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "GCP/GCP DevOps/GCP compute services/Cloud Run Functions.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Cloud Run Functions"
+            }
+          },
+          {
+            "id": "4575dee6ab9e10f6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9e79e2d258728d57",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Data storage/Delta lake/Delta lake OPTIMIZE command.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Delta lake OPTIMIZE command"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "graph:Open graph view": false,
+      "switcher:Open quick switcher": false,
+      "daily-notes:Open today's daily note": true,
+      "templates:Insert template": true,
+      "command-palette:Open command palette": true
+    }
+  },
+  "active": "4c63f9680007f8e1",
+  "lastOpenFiles": [
+    "Databricks/Databricks index.md",
+    "Data architecture/Databricks/Databricks index.md",
+    "Data architecture/Databricks/Databricks data governance/Databricks data governance identities.md",
+    "Data architecture/Databricks/Databricks data governance/Databricks data governance introduction.md",
+    "Data architecture/Databricks/Databricks data governance/Databricks data governance access controls.md",
+    "Data storage/Delta lake/Delta lake OPTIMIZE command.md",
+    "Data storage/Delta lake/Delta lake index.md",
+    "Data storage/Delta lake/Delta lake DML operations.md",
+    "Data architecture/Databricks/Delta lake/Delta lake introduction.md",
+    "Data architecture/Databricks/Databricks CI-CD/Declarative automation bundles.md",
+    "Data architecture/Databricks/Databricks CI-CD",
+    "Data storage/Delta lake/Delta lake shallow and deep clones.md",
+    "Data storage/Delta lake/Delta lake deletion vectors.md",
+    "Data storage/Delta lake/Delta lake schema evolution.md",
+    "Data storage/Delta lake/Delta lake schema validation.md",
+    "Data storage/Delta lake/Delta lake time travel and versioning.md",
+    "Data storage/Delta lake/Delta lake pessimistic vs optimistic concurrency.md",
+    "Data storage/Delta lake/Delta lake transaction log.md",
+    "Excalidraw/Drawing 2026-06-06 19.07.50.excalidraw.md",
+    "Excalidraw/Drawing 2026-06-06 18.33.17.excalidraw.md",
+    "Excalidraw/Drawing 2026-06-06 18.14.30.excalidraw.md",
+    "Data storage/Delta lake/Delta lake data reliability.md",
+    "Data storage/Delta lake/Delta lake ACID.md",
+    "Data architecture/Databricks/Delta lake/Delta lake vacuum.md",
+    "Data architecture/Databricks/Delta lake/Delta lake transaction log deprecated.md",
+    "Data architecture/Databricks/Delta lake/Delta lake table properties.md",
+    "Data architecture/Databricks/Delta lake/Delta lake insert overwrite and partitioning.md",
+    "Images/Pasted image 20260620193326.png",
+    "Images/Pasted image 20260615163550.png",
+    "Images/Pasted image 20260614160246.png",
+    "Images/Pasted image 20260614155549.png",
+    "Images/Pasted image 20260613073456.png",
+    "Data concepts",
+    "Data storage/Delta lake",
+    "Images/Pasted image 20260525123537.png",
+    "Images/Pasted image 20260525123156.png",
+    "Images/Pasted image 20260525112645.png",
+    "Images/Pasted image 20260525102154.png",
+    "Images/Pasted image 20260525091620.png",
+    "Data storage/Snowflake",
+    "Data processing/Data ingestion",
+    "Data architecture/Databricks/Databricks unity catalog/Databricks data governance",
+    "Data governance",
+    "Data architecture/Databricks/Databricks SQL Warehouse",
+    "Data architecture/Databricks/Lakeflow jobs",
+    "Data architecture/Databricks/Databricks data governance"
+  ]
+}
